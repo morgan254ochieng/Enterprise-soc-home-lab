@@ -1,0 +1,29 @@
+﻿# OS & editor junk
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+
+# Secrets, keys, credentials & local configs
+*.pem
+*.key
+*.pfx
+*.p12
+*.env
+*secret*
+*password*
+*credential*
+
+# Heavy lab artifacts, logs & VM files
+*.iso
+*.ova
+*.vhd
+*.vhdx
+*.vdi
+*.vmdk
+*.evtx
+*.pcap
+*.pcapng
+*.zip
+*.7z
+*.tar.gz
